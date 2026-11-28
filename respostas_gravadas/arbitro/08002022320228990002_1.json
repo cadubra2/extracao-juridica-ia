@@ -1,0 +1,73 @@
+{
+ "numero": "0800202-23.2022.8.99.0002",
+ "reclamante": "Condomínio Residencial Jardim das Acácias",
+ "reclamado": "Companhia de Águas Exemplo S/A",
+ "polo_cliente": "passivo",
+ "especie": "Repetição de indébito - tarifa cobrada por estimativa",
+ "distribuicao": "2022-06-08",
+ "em_aberto_data_base": "sim",
+ "motivo_fora": null,
+ "estagio_data_base": "Cumprimento de sentença com cálculo homologado em 14/08/2025, sem pagamento",
+ "estagio_atual": "Depósito judicial do débito em 20/02/2026",
+ "resultado": "desfavorável",
+ "risco": "Provável",
+ "justificativa_risco": "Cálculo homologado em 14/08/2025 em cumprimento de sentença transitada em julgado.",
+ "valor_causa": 9500.0,
+ "valor_estimado": 10000.0,
+ "base_valor": "cálculo homologado",
+ "valor_calculo": null,
+ "numero_origem": null,
+ "pagamentos_apos_data_base": [
+  {
+   "data": "2026-02-20",
+   "valor": 11000.0,
+   "forma": "depósito judicial"
+  }
+ ],
+ "honorarios_custas_devidos": "Honorários de sucumbência de R$ 1.000,00 incluídos no cálculo homologado",
+ "honorarios_valor": 1000.0,
+ "honorarios_calculo": null,
+ "observacoes": "O total homologado (R$ 11.000,00) soma principal e honorários; o principal é R$ 10.000,00. O depósito de 2026 quitou os dois.",
+ "confianca": "alta",
+ "conferir": false,
+ "motivo_conferir": null,
+ "citacoes": [
+  {
+   "campo": "polo_cliente",
+   "doc_id": "CAPA",
+   "trecho": "Polo passivo: COMPANHIA DE AGUAS EXEMPLO S/A - CNPJ 11.222.333/0001-81"
+  },
+  {
+   "campo": "em_aberto_data_base",
+   "doc_id": "DATAJUD",
+   "trecho": "20/02/2026 - Juntada de comprovante de depósito judicial"
+  },
+  {
+   "campo": "risco",
+   "doc_id": "2003",
+   "trecho": "HOMOLOGO os cálculos da Contadoria Judicial, que apuraram o débito total de R$ 11.000,00 (onze mil reais)"
+  },
+  {
+   "campo": "valor_estimado",
+   "doc_id": "2003",
+   "trecho": "dos quais R$ 10.000,00 correspondem ao principal"
+  },
+  {
+   "campo": "honorarios_custas_devidos",
+   "doc_id": "2003",
+   "trecho": "dos quais R$ 10.000,00 correspondem ao principal e R$ 1.000,00 aos honorários de sucumbência"
+  },
+  {
+   "campo": "pagamentos_apos_data_base[0]",
+   "doc_id": "2004",
+   "trecho": "Valor depositado: R$ 11.000,00"
+  }
+ ],
+ "arbitragem": [
+  {
+   "campo": "valor_estimado",
+   "escolha": "B",
+   "motivo": "A decisão de 14/08/2025 (DOC 2003) separa R$ 10.000,00 de principal e R$ 1.000,00 de honorários; a leitura A somou os honorários no principal e os contaria duas vezes."
+  }
+ ]
+}

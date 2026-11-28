@@ -1,0 +1,50 @@
+{
+ "numero": "0800303-34.2025.8.99.0001",
+ "reclamante": "Padaria e Confeitaria Pão Dourado Ltda",
+ "reclamado": "Companhia de Águas Exemplo S/A",
+ "polo_cliente": "passivo",
+ "especie": "Obrigação de fazer c/c indenização - corte indevido do fornecimento",
+ "distribuicao": "2025-06-02",
+ "em_aberto_data_base": "sim",
+ "motivo_fora": null,
+ "estagio_data_base": "Fase de conciliação concluída sem acordo (18/11/2025), aguardando contestação; tutela de religação deferida",
+ "estagio_atual": "Contestação juntada em 20/01/2026; sem sentença",
+ "resultado": "sem sentença",
+ "risco": "Possível",
+ "justificativa_risco": "Processo sem sentença; a audiência de conciliação de 18/11/2025 terminou sem acordo.",
+ "valor_causa": 25000.0,
+ "valor_estimado": 25000.0,
+ "base_valor": "valor da causa",
+ "valor_calculo": null,
+ "numero_origem": null,
+ "pagamentos_apos_data_base": [],
+ "honorarios_custas_devidos": null,
+ "honorarios_valor": null,
+ "honorarios_calculo": null,
+ "observacoes": "A tutela de urgência de 10/06/2025 mandou religar a água em 48 horas; não há multa acumulada calculada.",
+ "confianca": "alta",
+ "conferir": true,
+ "motivo_conferir": "Total de R$ 25.000,00 (acima de R$ 20.000) apoiado só no valor da causa.",
+ "citacoes": [
+  {
+   "campo": "polo_cliente",
+   "doc_id": "CAPA",
+   "trecho": "Polo passivo: COMPANHIA DE AGUAS EXEMPLO S/A - CNPJ 11.222.333/0001-81"
+  },
+  {
+   "campo": "em_aberto_data_base",
+   "doc_id": "3003",
+   "trecho": "Aberta a audiência, as partes não chegaram a acordo. Os autos seguem para apresentação de contestação"
+  },
+  {
+   "campo": "risco",
+   "doc_id": "DATAJUD",
+   "trecho": "18/11/2025 - Audiência de conciliação realizada sem acordo"
+  },
+  {
+   "campo": "valor_estimado",
+   "doc_id": "CAPA",
+   "trecho": "Valor da causa: R$ 25.000,00"
+  }
+ ]
+}

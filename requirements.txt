@@ -1,0 +1,4 @@
+# O modo simulado e os testes usam só a biblioteca padrão do Python (3.10+).
+# Instale apenas o SDK do provedor que for usar no modo real (versão recente):
+openai
+anthropic

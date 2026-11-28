@@ -1,0 +1,50 @@
+{
+ "numero": "0800505-56.2023.8.99.0001",
+ "reclamante": "Raimundo Nonato Sousa",
+ "reclamado": "Companhia de Águas Exemplo S/A",
+ "polo_cliente": "passivo",
+ "especie": "Ação de indenização (JEC) - inscrição em cadastro de inadimplentes",
+ "distribuicao": "2023-07-03",
+ "em_aberto_data_base": "sim",
+ "motivo_fora": null,
+ "estagio_data_base": "Sentença de improcedência (10/04/2025); recurso inominado do autor pendente na Turma Recursal",
+ "estagio_atual": "Recurso inominado concluso ao relator desde 10/03/2026",
+ "resultado": "favorável ao cliente",
+ "risco": "Remota",
+ "justificativa_risco": "Sentença de improcedência de 10/04/2025 ainda não revertida.",
+ "valor_causa": 15000.0,
+ "valor_estimado": 15000.0,
+ "base_valor": "valor da causa",
+ "valor_calculo": null,
+ "numero_origem": null,
+ "pagamentos_apos_data_base": [],
+ "honorarios_custas_devidos": null,
+ "honorarios_valor": null,
+ "honorarios_calculo": null,
+ "observacoes": "Valor da causa informado como exposição máxima, caso o recurso do autor seja provido.",
+ "confianca": "alta",
+ "conferir": false,
+ "motivo_conferir": null,
+ "citacoes": [
+  {
+   "campo": "polo_cliente",
+   "doc_id": "CAPA",
+   "trecho": "Polo passivo: COMPANHIA DE AGUAS EXEMPLO S/A - CNPJ 11.222.333/0001-81"
+  },
+  {
+   "campo": "em_aberto_data_base",
+   "doc_id": "5003",
+   "trecho": "interpõe recurso inominado e requer a reforma integral da decisão"
+  },
+  {
+   "campo": "risco",
+   "doc_id": "5002",
+   "trecho": "JULGO IMPROCEDENTES os pedidos, uma vez que a dívida que originou a inscrição foi comprovada pela ré"
+  },
+  {
+   "campo": "valor_estimado",
+   "doc_id": "CAPA",
+   "trecho": "Valor da causa: R$ 15.000,00"
+  }
+ ]
+}

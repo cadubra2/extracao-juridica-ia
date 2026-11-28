@@ -1,0 +1,45 @@
+{
+ "numero": "0800404-45.2024.8.99.0003",
+ "reclamante": "Terezinha Alves Moreira",
+ "reclamado": "Águas do Vale Concessionária SPE Ltda",
+ "polo_cliente": "outro",
+ "especie": "Declaração de inexistência de débito c/c indenização (JEC)",
+ "distribuicao": "2024-09-09",
+ "em_aberto_data_base": "sim",
+ "motivo_fora": null,
+ "estagio_data_base": "Sem sentença; audiência de instrução designada em 15/10/2025",
+ "estagio_atual": "Sem sentença; aguardando a audiência de instrução",
+ "resultado": "sem sentença",
+ "risco": "Remota",
+ "justificativa_risco": "A ré citada é a Águas do Vale Concessionária SPE Ltda (despacho de 01/10/2024); o cliente não é parte.",
+ "valor_causa": 8000.0,
+ "valor_estimado": null,
+ "base_valor": null,
+ "valor_calculo": null,
+ "numero_origem": null,
+ "pagamentos_apos_data_base": [],
+ "honorarios_custas_devidos": null,
+ "honorarios_valor": null,
+ "honorarios_calculo": null,
+ "observacoes": "O cliente só é mencionado na inicial como antiga prestadora; a fatura impugnada foi emitida pela concessionária.",
+ "confianca": "alta",
+ "conferir": false,
+ "motivo_conferir": null,
+ "citacoes": [
+  {
+   "campo": "polo_cliente",
+   "doc_id": "CAPA",
+   "trecho": "Polo passivo: AGUAS DO VALE CONCESSIONARIA SPE LTDA"
+  },
+  {
+   "campo": "em_aberto_data_base",
+   "doc_id": "DATAJUD",
+   "trecho": "15/10/2025 - Designada audiência de instrução e julgamento"
+  },
+  {
+   "campo": "risco",
+   "doc_id": "4002",
+   "trecho": "Cite-se a ré ÁGUAS DO VALE CONCESSIONÁRIA SPE LTDA para comparecer à audiência de conciliação"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "numero": "0800303-34.2025.8.99.0001",
+ "documentos": [
+  {"id": "3001", "nome": "Petição inicial", "data": "2025-06-02"},
+  {"id": "3002", "nome": "Decisão", "data": "2025-06-10"},
+  {"id": "3003", "nome": "Termo de audiência", "data": "2025-11-18"}
+ ]
+}

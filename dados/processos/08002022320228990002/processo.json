@@ -1,0 +1,9 @@
+{
+ "numero": "0800202-23.2022.8.99.0002",
+ "documentos": [
+  {"id": "2001", "nome": "Sentença", "data": "2023-11-22"},
+  {"id": "2002", "nome": "Certidão de trânsito em julgado", "data": "2024-02-15"},
+  {"id": "2003", "nome": "Decisão de homologação de cálculos", "data": "2025-08-14"},
+  {"id": "2004", "nome": "Comprovante de depósito judicial", "data": "2026-02-20"}
+ ]
+}

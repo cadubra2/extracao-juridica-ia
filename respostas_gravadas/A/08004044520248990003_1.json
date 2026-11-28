@@ -1,0 +1,50 @@
+{
+ "numero": "0800404-45.2024.8.99.0003",
+ "reclamante": "Terezinha Alves Moreira",
+ "reclamado": "Companhia de Águas Exemplo S/A",
+ "polo_cliente": "passivo",
+ "especie": "Declaração de inexistência de débito c/c indenização (JEC)",
+ "distribuicao": "2024-09-09",
+ "em_aberto_data_base": "sim",
+ "motivo_fora": null,
+ "estagio_data_base": "Sem sentença; audiência de instrução designada em 15/10/2025",
+ "estagio_atual": "Sem sentença; aguardando a audiência de instrução",
+ "resultado": "sem sentença",
+ "risco": "Possível",
+ "justificativa_risco": "Processo sem sentença, com audiência de instrução designada em 15/10/2025.",
+ "valor_causa": 8000.0,
+ "valor_estimado": 8000.0,
+ "base_valor": "valor da causa",
+ "valor_calculo": null,
+ "numero_origem": null,
+ "pagamentos_apos_data_base": [],
+ "honorarios_custas_devidos": null,
+ "honorarios_valor": null,
+ "honorarios_calculo": null,
+ "observacoes": "A inicial menciona a Companhia de Águas Exemplo S/A como prestadora do serviço.",
+ "confianca": "média",
+ "conferir": false,
+ "motivo_conferir": null,
+ "citacoes": [
+  {
+   "campo": "polo_cliente",
+   "doc_id": "4001",
+   "trecho": "sucedendo a antiga prestadora, Companhia de Águas Exemplo S/A"
+  },
+  {
+   "campo": "em_aberto_data_base",
+   "doc_id": "DATAJUD",
+   "trecho": "15/10/2025 - Designada audiência de instrução e julgamento"
+  },
+  {
+   "campo": "risco",
+   "doc_id": "DATAJUD",
+   "trecho": "15/10/2025 - Designada audiência de instrução e julgamento"
+  },
+  {
+   "campo": "valor_estimado",
+   "doc_id": "CAPA",
+   "trecho": "Valor da causa: R$ 8.000,00"
+  }
+ ]
+}
